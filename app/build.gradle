@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.hokbentoto.phishingdetector'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.hokbentoto.phishingdetector'
+        minSdk 23
+        targetSdk 34
+        versionCode 3
+        versionName '2.1'
+    }
+}
